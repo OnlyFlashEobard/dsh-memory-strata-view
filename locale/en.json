@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Memory strata",
+    "description": "A read-only memory cross-section for memory-manager: open Memory strata in the left sidebar to preview which saved memories enter the next model call, compare that preview with the last actual runtime-context snapshot, simulate pausing an entry, inspect origin and change timeline, and see duplicate or stale health hints. Updates follow memory changes; editing stays on the Memory page."
+  }
+}

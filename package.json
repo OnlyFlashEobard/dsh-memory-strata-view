@@ -1,0 +1,86 @@
+{
+  "name": "dsh-memory-strata-view",
+  "version": "0.3.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "OnlyFlashEobard",
+  "description": "Read-only memory cross-section for DeepSeek Harness: preview the next memory injection, compare it with the last actual snapshot, simulate pausing an entry, and inspect origins, timeline, and health hints.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "memory",
+    "context",
+    "visualization",
+    "timeline",
+    "health",
+    "memory-manager"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OnlyFlashEobard/dsh-memory-strata-view.git"
+  },
+  "homepage": "https://github.com/OnlyFlashEobard/dsh-memory-strata-view#readme",
+  "bugs": {
+    "url": "https://github.com/OnlyFlashEobard/dsh-memory-strata-view/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "health.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "scripts",
+    "test"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "catalog": {
+      "category": "ui",
+      "summary": {
+        "en": "Read-only memory cross-section for DeepSeek Harness: preview the next memory injection, compare the last actual snapshot, simulate pausing an entry, and inspect history and health hints.",
+        "zh": "只读的上下文记忆剖面：查看下一次带入的记忆并对照最近实际快照，模拟暂停某条记忆，追踪来源与预算变化，发现重复或长期未更新的提示。拥有独立的左侧栏主页面。"
+      },
+      "capabilities": [
+        "memory"
+      ]
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-typert-protocol": ">=0.3.0-rc.4"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-typert-protocol": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "check": "node scripts/check-contract.mjs",
+    "test": "node scripts/run-tests.mjs"
+  }
+}

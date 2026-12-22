@@ -1,0 +1,6 @@
+# Bundle patch for dsh-memory-strata-view: one Host row serves the read-only
+# preview snapshot; this package's dsh.client half registers the sidebar entry
+# and its independent main page.
+- insert:
+    - id: memory-strata
+      name: 'dsh-memory-strata-view'
