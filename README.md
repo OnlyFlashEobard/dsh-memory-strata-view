@@ -31,7 +31,7 @@ DeepSeek Harness 的上下文记忆可视化插件。它给 `memory-manager` 装
 
 ## 安装与使用
 
-1. 安装并启用配套的 `dsh-memory-manager`（0.4.0+，提供共享 planner、实际快照捕获、模拟、变更 revision、来源与时间线）与本插件 `dsh-memory-strata-view`。
+1. 安装并启用配套的 `dsh-context-memory-manager`（0.4.0+，提供共享 planner、实际快照捕获、模拟、变更 revision、来源与时间线）与本插件 `dsh-memory-strata-view`。
    可在 DSH 插件商店搜索 **记忆剖面 / Memory strata** 安装（商店从 GitHub 仓库每日构建），或在支持插件安装的 DSH 中执行：
    `dsh plugin add https://github.com/OnlyFlashEobard/dsh-memory-strata-view`
 2. 在左侧栏点击 **记忆剖面**。
